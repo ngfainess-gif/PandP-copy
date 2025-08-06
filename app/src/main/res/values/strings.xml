@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">passengerandbustracker</string>
+    <string name="send_package">Send Package</string>
+    <string name="track_package">Track Package</string>
+    <string name="view_buses">View Buses</string>
+    <string name="hail_bus">Hail Bus</string>
+    <string name="chat">Chat</string>
+</resources>
